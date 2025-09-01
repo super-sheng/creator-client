@@ -1,11 +1,11 @@
-# shadcn/ui monorepo template
+# creator-client
 
 This template is for creating a monorepo with shadcn/ui.
 
 ## Usage
 
 ```bash
-pnpm dlx shadcn@latest init
+pnpm dev
 ```
 
 ## Adding components
