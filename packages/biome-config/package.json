@@ -1,0 +1,19 @@
+{
+  "name": "@workspace/biome-config",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'Biome config package - no linting needed'",
+    "format": "echo 'Biome config package - no formatting needed'",
+    "check": "echo 'Biome config package - no checking needed'"
+  },
+  "exports": {
+    "./base": "./base.json",
+    "./next-js": "./next-js.json",
+    "./react": "./react.json"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.2"
+  }
+}
